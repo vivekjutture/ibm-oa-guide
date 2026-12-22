@@ -116,7 +116,7 @@ export default function ContactForm() {
       {choosing && (
         <MailPopup
           subject={`${labels.subject} ${values.name.trim()}`}
-          message={`${values.message.trim()}\n\n${values.name.trim()}`}
+          message={`${values.message.trim()}\n\n--------------\n${values.name.trim()}`}
           onClose={() => setChoosing(false)}
         />
       )}
