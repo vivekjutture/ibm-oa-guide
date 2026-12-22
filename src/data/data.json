@@ -1,0 +1,454 @@
+{
+  "site": {
+    "title": "IBM OA (Online Assesment) guide",
+    "shareText": "IBM software engineer OA, explained in 5 minutes:"
+  },
+  "profile": {
+    "name": "Vivek J. Utture",
+    "email": "vivekutture.work@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vivekjutture",
+    "website": "https://vivekjutture.com"
+  },
+  "home": {
+    "title": "Got the OA? Chill.",
+    "lede": "The IBM software engineer online assessment, explained by someone who took it. Read it in 5 minutes, no cap.",
+    "clock": {
+      "heading": "90 minutes for 2 problems. I was done in 25.",
+      "totalMinutes": 90,
+      "usedMinutes": 25,
+      "usedLabel": "25 min",
+      "leftLabel": "65 min left",
+      "text": "Small flex, but there is a reason. I practise on LeetCode, so the patterns already felt familiar."
+    },
+    "storyHeading": "The lore 📜",
+    "story": [
+      {
+        "art": "resume",
+        "title": "Resume got shortlisted",
+        "text": "After that, I got the HackerRank link."
+      },
+      {
+        "art": "code",
+        "title": "2 DSA problems",
+        "text": "One was on arrays. The other was on linked lists or strings. I don't remember which."
+      },
+      {
+        "art": "mcq",
+        "title": "Technical MCQs",
+        "text": "Between 15 and 30 questions, all on core subjects. Easy to medium level."
+      },
+      {
+        "art": "tests",
+        "title": "Every test case passed",
+        "text": "Both problems, all green."
+      },
+      {
+        "art": "nocall",
+        "title": "Then, no call",
+        "text": "I was not shortlisted for the next round. I don't know why, and I already had 2+ years of experience."
+      }
+    ],
+    "takeawayHeading": "So what do you do? 🚀",
+    "takeaway": "Clear the OA, but don't sit waiting for one company. Keep applying to others in the same week."
+  },
+  "test": {
+    "title": "What's in the test?",
+    "lede": "This is the paper I got on HackerRank in 2025, for a software engineer role.",
+    "facts": [
+      {
+        "art": "code",
+        "title": "2 DSA problems",
+        "text": "Based on LeetCode patterns, but not the exact LeetCode problems."
+      },
+      {
+        "art": "clock",
+        "title": "90 minutes for coding",
+        "text": "Only for the 2 DSA problems. Plenty of time if you know the patterns."
+      },
+      {
+        "art": "mcq",
+        "title": "15 to 30 MCQs",
+        "text": "DBMS, OS, C, DSA and a little networking. No aptitude. This part was separate from the 90 minutes."
+      }
+    ],
+    "note": "I took this with 2+ years of experience. Fresher and campus papers can be different, so trust your invite email first.",
+    "reportsHeading": "The tea from other candidates* ☕",
+    "reportsNote": "* Unofficial. These are experiences shared online by candidates in India, not information from IBM. Last checked on 22 December 2026.",
+    "reports": [
+      {
+        "where": "Gurgaon, October 2026",
+        "text": "2 LeetCode-type problems in 90 minutes.",
+        "source": "Glassdoor",
+        "url": "https://www.glassdoor.com/Interview/IBM-Software-Engineer-Interview-Questions-EI_IE354.0,3_KO4,21.htm"
+      },
+      {
+        "where": "Bengaluru, September 2025",
+        "text": "3 problems in 90 minutes: one pattern problem, one maths problem and one SQL query.",
+        "source": "Taro",
+        "url": "https://www.jointaro.com/interviews/companies/ibm/experiences/software-development-engineer-sde-bengaluru-september-1-2025-no-offer-positive-0684dc2c/"
+      },
+      {
+        "where": "Campus drive, September 2025",
+        "text": "2 easy problems, one on anagrams and one on a priority queue.",
+        "source": "GeeksforGeeks",
+        "url": "https://www.geeksforgeeks.org/interview-experiences/ibm-india-interview-experience-for-software-developer-on-campus/"
+      }
+    ],
+    "afterHeading": "If you clear it 🎉",
+    "afterText": "Candidates in India report some of these rounds next. The order and the number of rounds change with each drive.",
+    "after": [
+      {
+        "art": "code",
+        "title": "A second coding test",
+        "text": "Often at a centre or on campus."
+      },
+      {
+        "art": "speak",
+        "title": "English round",
+        "text": "Spoken, or short written answers."
+      },
+      {
+        "art": "interview",
+        "title": "Technical interview",
+        "text": ""
+      },
+      {
+        "art": "hr",
+        "title": "HR interview",
+        "text": ""
+      }
+    ]
+  },
+  "prep": {
+    "title": "What to practise",
+    "lede": "Learn the pattern, not the exact problem.",
+    "languageHeading": "Pick your language first 👨‍💻",
+    "language": [
+      {
+        "icon": "cpp",
+        "title": "I use C++",
+        "text": "I know Java and Python too, but my logic is clearest in C++, so I used it in the test."
+      },
+      {
+        "icon": "brain",
+        "title": "Why C++ works for me",
+        "text": "You get fewer ready-made shortcuts, so you write the logic yourself. Anyone reading your code can see that you really know it."
+      },
+      {
+        "icon": "python",
+        "title": "Java or Python? No problem",
+        "text": "Use whatever you are comfortable with. No one is judging you."
+      }
+    ],
+    "listHeading": "Now start ticking ✅",
+    "savedNote": "Ticks are saved on this device.",
+    "tabs": [
+      {
+        "id": "dsa",
+        "label": "DSA*",
+        "note": "* Unofficial list. I made it from my own test and common DSA topics. The links are LeetCode practice problems, not IBM's questions.",
+        "groups": [
+          {
+            "title": "🔢 Arrays",
+            "items": [
+              {
+                "id": "two-sum",
+                "name": "Two Sum",
+                "url": "https://leetcode.com/problems/two-sum/"
+              },
+              {
+                "id": "stock",
+                "name": "Best Time to Buy and Sell Stock",
+                "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+              },
+              {
+                "id": "max-subarray",
+                "name": "Maximum Subarray",
+                "url": "https://leetcode.com/problems/maximum-subarray/"
+              }
+            ]
+          },
+          {
+            "title": "🔤 Strings",
+            "items": [
+              {
+                "id": "anagram",
+                "name": "Valid Anagram",
+                "url": "https://leetcode.com/problems/valid-anagram/"
+              },
+              {
+                "id": "palindrome",
+                "name": "Valid Palindrome",
+                "url": "https://leetcode.com/problems/valid-palindrome/"
+              },
+              {
+                "id": "longest-substring",
+                "name": "Longest Substring Without Repeating Characters",
+                "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+              }
+            ]
+          },
+          {
+            "title": "🔍 Sorting and searching",
+            "items": [
+              {
+                "id": "sort-colors",
+                "name": "Sort Colors",
+                "url": "https://leetcode.com/problems/sort-colors/"
+              },
+              {
+                "id": "binary-search",
+                "name": "Binary Search",
+                "url": "https://leetcode.com/problems/binary-search/"
+              },
+              {
+                "id": "merge-intervals",
+                "name": "Merge Intervals",
+                "url": "https://leetcode.com/problems/merge-intervals/"
+              }
+            ]
+          },
+          {
+            "title": "🔗 Linked lists",
+            "items": [
+              {
+                "id": "reverse-list",
+                "name": "Reverse Linked List",
+                "url": "https://leetcode.com/problems/reverse-linked-list/"
+              },
+              {
+                "id": "merge-lists",
+                "name": "Merge Two Sorted Lists",
+                "url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+              },
+              {
+                "id": "list-cycle",
+                "name": "Linked List Cycle",
+                "url": "https://leetcode.com/problems/linked-list-cycle/"
+              }
+            ]
+          },
+          {
+            "title": "🥞 Stacks and queues",
+            "items": [
+              {
+                "id": "valid-parentheses",
+                "name": "Valid Parentheses",
+                "url": "https://leetcode.com/problems/valid-parentheses/"
+              },
+              {
+                "id": "queue-stacks",
+                "name": "Implement Queue using Stacks",
+                "url": "https://leetcode.com/problems/implement-queue-using-stacks/"
+              },
+              {
+                "id": "min-stack",
+                "name": "Min Stack",
+                "url": "https://leetcode.com/problems/min-stack/"
+              }
+            ]
+          },
+          {
+            "title": "🗝️ Hashmap and heap",
+            "items": [
+              {
+                "id": "group-anagrams",
+                "name": "Group Anagrams",
+                "url": "https://leetcode.com/problems/group-anagrams/"
+              },
+              {
+                "id": "top-k",
+                "name": "Top K Frequent Elements",
+                "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+              },
+              {
+                "id": "kth-largest",
+                "name": "Kth Largest Element in an Array",
+                "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+              }
+            ]
+          },
+          {
+            "title": "🌳 Trees",
+            "items": [
+              {
+                "id": "tree-depth",
+                "name": "Maximum Depth of Binary Tree",
+                "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+              },
+              {
+                "id": "invert-tree",
+                "name": "Invert Binary Tree",
+                "url": "https://leetcode.com/problems/invert-binary-tree/"
+              },
+              {
+                "id": "level-order",
+                "name": "Binary Tree Level Order Traversal",
+                "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+              }
+            ]
+          },
+          {
+            "title": "🗃️ SQL",
+            "items": [
+              {
+                "id": "combine-tables",
+                "name": "Combine Two Tables",
+                "url": "https://leetcode.com/problems/combine-two-tables/"
+              },
+              {
+                "id": "second-salary",
+                "name": "Second Highest Salary",
+                "url": "https://leetcode.com/problems/second-highest-salary/"
+              },
+              {
+                "id": "duplicate-emails",
+                "name": "Duplicate Emails",
+                "url": "https://leetcode.com/problems/duplicate-emails/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "core",
+        "label": "Core subjects*",
+        "note": "* Unofficial list. I made it from the MCQs I got and common interview topics. It is not IBM's syllabus.",
+        "groups": [
+          {
+            "title": "🧠 DSA basics",
+            "items": [
+              {
+                "id": "complexity",
+                "name": "Time complexity",
+                "text": "Big O of loops, recursion and common operations"
+              },
+              {
+                "id": "sorting",
+                "name": "Sorting without built-ins",
+                "text": "Write bubble, selection, insertion, merge and quick sort yourself"
+              },
+              {
+                "id": "structures",
+                "name": "Arrays to trees",
+                "text": "Arrays, strings, linked lists, stacks, queues and tree traversals, in code"
+              }
+            ]
+          },
+          {
+            "title": "⚙️ Operating systems",
+            "items": [
+              {
+                "id": "scheduling",
+                "name": "Process scheduling",
+                "text": "How FCFS, SJF and Round Robin choose the next process"
+              },
+              {
+                "id": "scheduling-code",
+                "name": "Scheduling in code",
+                "text": "Write FCFS and Round Robin once, in case you are asked to code them"
+              },
+              {
+                "id": "os-memory",
+                "name": "Deadlock and memory",
+                "text": "Process vs thread, deadlock, paging, virtual memory"
+              }
+            ]
+          },
+          {
+            "title": "🗃️ DBMS",
+            "items": [
+              {
+                "id": "joins",
+                "name": "Keys and joins",
+                "text": "Primary and foreign keys, inner, left and right joins"
+              },
+              {
+                "id": "normal-forms",
+                "name": "Normal forms and ACID",
+                "text": "1NF to BCNF, transactions, indexes"
+              }
+            ]
+          },
+          {
+            "title": "🌐 C and networking",
+            "items": [
+              {
+                "id": "c",
+                "name": "C programming",
+                "text": "Pointers, arrays, storage classes, output questions"
+              },
+              {
+                "id": "networks",
+                "name": "Networking",
+                "text": "OSI layers, TCP vs UDP, IP address, HTTP"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "testday": {
+    "title": "Test day, sorted",
+    "lede": "90 minutes, only for the 2 DSA problems. Tap a block to see the plan.",
+    "plan": [
+      {
+        "minutes": 5,
+        "title": "Read both problems",
+        "text": "Don't type yet. Read both and pick the easier one."
+      },
+      {
+        "minutes": 30,
+        "title": "Easier problem",
+        "text": "Write a simple version that works, then improve it. Submit and move on."
+      },
+      {
+        "minutes": 40,
+        "title": "Second problem",
+        "text": "Start with the slow, obvious solution. Partly working code can still pass some test cases."
+      },
+      {
+        "minutes": 15,
+        "title": "Recheck",
+        "text": "Test edge cases: empty input, one element, repeated values, very large input."
+      }
+    ],
+    "greenHeading": "Green flags ✅",
+    "green": [
+      "Laptop charged, phone hotspot ready",
+      "Webcam and HackerRank app checked, if your invite asks for them",
+      "Coding in the language you know best",
+      "Taking the test a day or two before the deadline"
+    ],
+    "redHeading": "Red flags 🚩",
+    "red": [
+      {
+        "text": "Using ChatGPT or any other AI tool. IBM can disqualify you for it.",
+        "source": "IBM's rule",
+        "url": "https://www.ibm.com/in-en/careers/faq"
+      },
+      {
+        "text": "Waiting until the last day. IBM asks you to finish within 7 days of the invite.",
+        "source": "IBM's FAQ",
+        "url": "https://www.ibm.com/careers/blog/assessment-faq"
+      },
+      {
+        "text": "Copying code, or sharing the questions in groups."
+      }
+    ]
+  },
+  "connect": {
+    "title": "Stuck? Message me.",
+    "lede": "Stuck on a topic or confused about the process? Slide into my inbox.",
+    "form": {
+      "name": "Your name",
+      "message": "What are you stuck on?",
+      "button": "Send message",
+      "subject": "IBM OA question from"
+    },
+    "linksHeading": "Or find me here",
+    "shareHeading": "Know someone with the same invite?",
+    "shareButton": "Share this guide"
+  }
+}

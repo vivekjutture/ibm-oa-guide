@@ -1,0 +1,299 @@
+.art .paper,
+.art .white {
+  fill: var(--art-white);
+}
+.art .ink {
+  fill: var(--art-ink);
+}
+.art .yellow {
+  fill: var(--art-yellow);
+}
+.art .green {
+  fill: var(--art-green);
+}
+.art .pink {
+  fill: var(--art-pink);
+}
+.art .violet {
+  fill: var(--art-violet);
+}
+.art .ring {
+  fill: var(--art-white);
+  stroke: var(--art-ink);
+  stroke-width: 2;
+}
+
+.art [class*="-line"] {
+  fill: none;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.art .ink-line {
+  stroke: var(--art-ink);
+}
+.art .white-line {
+  stroke: var(--art-white);
+}
+.art .grey-line {
+  stroke: var(--art-grey);
+}
+.art .yellow-line {
+  stroke: var(--art-yellow);
+}
+.art .green-line {
+  stroke: var(--art-green);
+}
+.art .pink-line {
+  stroke: var(--art-pink);
+}
+.art .cyan-line {
+  stroke: var(--art-cyan);
+}
+.art .thick {
+  stroke-width: 5;
+}
+.art .thin {
+  stroke-width: 2.6;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .art * {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  .art .scan {
+    animation: art-scan 4.5s ease-in-out infinite;
+  }
+  .art .stamp {
+    animation: art-stamp 4.5s var(--ease-snap) infinite;
+  }
+
+  .art .typing > * {
+    stroke-dasharray: 60;
+    animation: art-type 5s linear infinite;
+  }
+  .art .typing > :nth-child(2) {
+    animation-delay: 0.35s;
+  }
+  .art .typing > :nth-child(3) {
+    animation-delay: 0.7s;
+  }
+  .art .typing > :nth-child(4) {
+    animation-delay: 1.05s;
+  }
+  .art .typing > :nth-child(5) {
+    animation-delay: 1.4s;
+  }
+  .art .blink {
+    animation: art-blink 1s steps(1) infinite;
+  }
+
+  .art .pick {
+    animation: art-pick 4.5s var(--ease-snap) infinite;
+  }
+
+  .art .case-tick {
+    animation: art-case 4.5s var(--ease-snap) infinite both;
+  }
+  .art .case:nth-child(3) .case-tick {
+    animation-delay: 0.35s;
+  }
+  .art .case:nth-child(4) .case-tick {
+    animation-delay: 0.7s;
+  }
+  .art .case:nth-child(5) .case-tick {
+    animation-delay: 1.05s;
+  }
+
+  .art .zzz > * {
+    animation: art-zzz 3.6s ease-in-out infinite;
+  }
+  .art .zzz > :nth-child(2) {
+    animation-delay: 0.5s;
+  }
+  .art .zzz > :nth-child(3) {
+    animation-delay: 1s;
+  }
+
+  .art .hand {
+    transform-box: view-box;
+    transform-origin: 60px 53px;
+    animation: art-hand 6s linear infinite;
+  }
+
+  .art .wave > * {
+    animation: art-wave 1.1s ease-in-out -0.33s infinite alternate;
+  }
+  .art .wave > :nth-child(2) {
+    animation-delay: -0.66s;
+  }
+  .art .wave > :nth-child(3) {
+    animation-delay: -0.99s;
+  }
+  .art .wave > :nth-child(4) {
+    animation-delay: -1.32s;
+  }
+
+  .art .ask {
+    animation: art-ask 5s var(--ease-snap) infinite;
+  }
+  .art .answer {
+    animation: art-answer 5s var(--ease-snap) infinite;
+  }
+}
+
+@keyframes art-scan {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  45% {
+    transform: translateY(68px);
+    opacity: 1;
+  }
+  52%,
+  94% {
+    transform: translateY(68px);
+    opacity: 0;
+  }
+  95% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes art-stamp {
+  0%,
+  46% {
+    transform: scale(0) rotate(-40deg);
+  }
+  56%,
+  94% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0);
+  }
+}
+
+@keyframes art-type {
+  0% {
+    stroke-dashoffset: 60;
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
+  }
+  10%,
+  90% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  95%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes art-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes art-pick {
+  0%,
+  12% {
+    transform: translateY(-34px);
+  }
+  24%,
+  36% {
+    transform: translateY(-17px);
+  }
+  50%,
+  92% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-34px);
+  }
+}
+
+@keyframes art-case {
+  0% {
+    transform: scale(0);
+  }
+  12%,
+  62% {
+    transform: scale(1);
+  }
+  70%,
+  100% {
+    transform: scale(0);
+  }
+}
+
+@keyframes art-zzz {
+  0% {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+  30%,
+  75% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-4px);
+    opacity: 0;
+  }
+}
+
+@keyframes art-hand {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes art-wave {
+  from {
+    transform: scaleY(0.45);
+  }
+  to {
+    transform: scaleY(1.25);
+  }
+}
+
+@keyframes art-ask {
+  0% {
+    transform: scale(0);
+  }
+  10%,
+  92% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0);
+  }
+}
+
+@keyframes art-answer {
+  0%,
+  30% {
+    transform: scale(0);
+  }
+  40%,
+  92% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(0);
+  }
+}
